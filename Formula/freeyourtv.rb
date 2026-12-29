@@ -1,9 +1,9 @@
 class Freeyourtv < Formula
   desc "Live TV dashboard & installer for Android TV, Google TV, and Fire TV (no AI required)"
   homepage "https://github.com/Bwillou1/free-your-tv"
-  url "https://github.com/Bwillou1/free-your-tv/archive/refs/tags/cli-v1.0.3.tar.gz"
-  sha256 "b3cba039b4d16cb328e0f7f65beec41b8c03f80945a889b0459b83346f96e474"
-  version "1.0.3"
+  url "https://github.com/Bwillou1/free-your-tv/archive/refs/tags/cli-v1.0.4.tar.gz"
+  sha256 "7994b518d4f768c8a295bb665bb72b772b81a14b6b76083620c69b191ae9bcc1"
+  version "1.0.4"
   license "MIT"
 
   depends_on "go" => :build
